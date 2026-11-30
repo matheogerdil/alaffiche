@@ -17,6 +17,7 @@
       :date="item.duree"
       :imageUrl="item.imageURL"
       @selectionner="gererSelection"
+      
     />
   </div>
 </template>

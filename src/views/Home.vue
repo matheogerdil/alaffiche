@@ -4,13 +4,14 @@ import AfficheCard from '@/components/AfficheCard.vue'
 import CinemaHeader from '@/components/CinemaHeader.vue'
 import FilmList from '@/components/FilmList.vue'
 import { films } from '@/assets/arena-lapraille.js'
+import { RouterLink,useRouter } from 'vue-router'
 
 const selectionActuelle = ref(null)
 const CinemaName = ref('praille')
 const Name = ref('test')
-
+const router = useRouter()
 function gererSelection(idChoisi) {
-  selectionActuelle.value = films.find((film) => film.id === idChoisi) ?? null
+  router.push('/film/'+idChoisi)
 }
 </script>
 
