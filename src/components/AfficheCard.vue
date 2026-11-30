@@ -9,7 +9,7 @@ defineProps({
         default: 'Événement'
     },
     date: {
-        type: String,
+        type: Number,
         required: true
     },
     imageUrl: {

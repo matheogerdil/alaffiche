@@ -12,7 +12,7 @@
             <ul class="nav">
                 <li><RouterLink to="/">Home</RouterLink></li>
                 <li><RouterLink to="/cinema/1">Accès au cinéma </RouterLink></li>
-                <li><a href="">lien 2</a></li>
+                <li><RouterLink to="/panier">Panier </RouterLink></li>
                 <li><a href="">lien 3</a></li>
             </ul>
         </nav>

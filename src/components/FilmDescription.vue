@@ -14,7 +14,7 @@
             <p>{{ filmsCurrent.langue }}</p>
             <p>{{ filmsCurrent.duree }}</p>
             <p class="tag--age">{{ filmsCurrent.ageLegal }}</p>
-        <SeanceCard v-for="value in filmsCurrent.seances" :salle="value.salle" :heure="value.heure"/>
+        <SeanceCard :idfilm="listingId" v-for="value in filmsCurrent.seances" :salle="value.salle" :heure="value.heure"/>
         </div>
         <p class="film-detail__description">{{ filmsCurrent.description }}</p>
     </article>
