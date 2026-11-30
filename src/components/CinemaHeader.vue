@@ -11,7 +11,7 @@
         <nav>
             <ul class="nav">
                 <li><RouterLink to="/">Home</RouterLink></li>
-                <li><a href="">lien 1</a></li>
+                <li><RouterLink to="/cinema/1">Accès au cinéma </RouterLink></li>
                 <li><a href="">lien 2</a></li>
                 <li><a href="">lien 3</a></li>
             </ul>

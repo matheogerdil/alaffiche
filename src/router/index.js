@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Home from '@/views/Home.vue'
+import Cinema from '@/views/Cinema.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -8,6 +9,12 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: Home
+    },
+      {
+      path: '/cinema/:id',
+      name: 'cinema',
+      component: Cinema,
+      props: route => ({ listingId: Number(route.params.id) })
     }
   ]
 })
